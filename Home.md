@@ -1,1 +1,1 @@
-Welcome to the feedback-delay-node wiki!
+![](https://github.com/altnode/feedback-delay-node/wiki/images/feedback-delay-node.png)
